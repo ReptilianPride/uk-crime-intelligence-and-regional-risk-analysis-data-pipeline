@@ -22,6 +22,10 @@ Detailed analysis is available in the following Jupyter notebooks:
 - [04_modeling_forecasting.ipynb](notebooks/04_modeling_forecasting.ipynb) - Crime forecasting models
 - [roughbook.ipynb](notebooks/roughbook.ipynb) - Complete analysis notebook
 
+## Reports
+- [Report PDF](reports/Executive_Brief_UK_Crime_Data.pdf) - PDF Version
+- [Report Markdown](reports/Insights&Recommendations.md) - Markdown Version
+
 ## How it works
 
 The system processes monthly street crime reports from UK police forces, covering data from 2023-2026. It performs:
